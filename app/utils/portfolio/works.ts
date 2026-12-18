@@ -4,7 +4,7 @@ export default [
     website: "https://mailchannels.com/",
     linkedin: "https://www.linkedin.com/company/mailchannels/",
     city: "Panama (Remote)",
-    position: "Lead Maintainer, Node.js SDK",
+    position: "Lead Maintainer, SDKs",
     period: "May 2026 — Present",
     bullets: []
   },
