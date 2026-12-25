@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{X as e,ht as r,q as n,t,yt as i}from"#entry";import{t as a}from"./DLYyU8Sz.js";var o={},s={class:`relative`},c=t(o,[[`render`,function(t,o){return r(),n(`div`,s,[e(a),i(t.$slots,`default`)])}]]);export{c as default};

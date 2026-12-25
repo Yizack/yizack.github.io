@@ -1,0 +1,1 @@
+import{At as e,G as t,Yt as n,ht as r,o,yt as a}from"#entry";import i from"./6MBoOKIX.js";var s={__name:`ProseTip`,setup(s){let c=o();return(o,s)=>(r(),t(i,{color:`success`,icon:n(c).ui.icons.tip},{default:e(()=>[a(o.$slots,`default`,{mdcUnwrap:`p`})]),_:3},8,[`icon`]))}};export{s as default};
