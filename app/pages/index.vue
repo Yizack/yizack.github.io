@@ -350,6 +350,7 @@ const openProjectDetails = (project: (typeof portfolio.projects)[number]) => {
       <GHContributions />
 
       <UModal
+        v-if="selectedProject"
         v-model:open="isProjectModalOpen"
         :title="selectedProject?.name"
         :description="selectedProject?.period"
@@ -360,7 +361,7 @@ const openProjectDetails = (project: (typeof portfolio.projects)[number]) => {
         close-icon="tabler:x"
       >
         <template #body>
-          <div v-if="selectedProject" class="space-y-6">
+          <div class="space-y-6">
             <p class="text-toned">
               {{ selectedProject.description }}
             </p>
@@ -396,6 +397,38 @@ const openProjectDetails = (project: (typeof portfolio.projects)[number]) => {
                 </li>
               </ul>
             </section>
+          </div>
+        </template>
+        <template #footer>
+          <div v-if="selectedProject.url || selectedProject.github" class="mt-auto flex w-full">
+            <UButton
+              v-if="selectedProject.github"
+              :to="selectedProject.github"
+              target="_blank"
+              rel="noopener noreferrer"
+              color="neutral"
+              variant="soft"
+              class="light:bg-slate-700 light:text-inverted light:hover:bg-slate-700/90
+                  dark:bg-accented dark:hover:bg-accented/75 flex items-center justify-center
+                  rounded-none px-4 py-3"
+              :class="selectedProject.url ? 'w-1/2' : 'w-full'"
+            >
+              <Icon name="bi:github" size="1rem" aria-hidden="true" />
+              <strong class="ms-1">View source</strong>
+            </UButton>
+            <UButton
+              v-if="selectedProject.url"
+              :to="selectedProject.url"
+              target="_blank"
+              rel="noopener noreferrer"
+              color="primary"
+              variant="solid"
+              class="flex items-center justify-center rounded-none px-4 py-3"
+              :class="selectedProject.github ? 'w-1/2' : 'w-full'"
+            >
+              <Icon name="solar:square-bottom-up-linear" size="1rem" aria-hidden="true" />
+              <strong class="ms-1">Visit site</strong>
+            </UButton>
           </div>
         </template>
       </UModal>
