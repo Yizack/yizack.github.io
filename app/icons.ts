@@ -9,8 +9,6 @@ export default [
   "bi:linkedin",
   "solar:square-academic-cap-2-linear",
   "solar:bolt-linear",
-  "solar:rocket-2-linear",
-  "solar:alt-arrow-right-line-duotone",
   "solar:programming-linear",
   "bi:github",
   "solar:square-bottom-up-linear",
@@ -28,6 +26,7 @@ export default [
   // Image Carousel icons
   "tabler:chevron-left",
   "tabler:chevron-right",
+  "tabler:chevron-down",
 
   // GitHub Contributions icons
   "octicon:star",
@@ -49,12 +48,16 @@ export default [
 
   // Javascript stack
   "logos:javascript",
+  "logos:typescript-icon",
   "logos:nodejs-icon-alt",
   "logos:vue",
   "logos:nuxt-icon",
-  "logos:typescript-icon",
+  "logos:nextjs-icon",
+  "logos:react",
   "logos:pnpm",
   "logos:npm-icon",
+  "logos:electron",
+  "logos:vitejs",
 
   // Database stack
   "logos:postgresql",

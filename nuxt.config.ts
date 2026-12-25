@@ -1,6 +1,6 @@
 import { SITE } from "./app/utils/site";
 import dimatisData from "./app/assets/data/all.json";
-import icons from "./icons";
+import icons from "./app/icons.ts";
 
 const fanlinks = dimatisData.map(data => "/" + ("cover" in data.fanlink ? data.fanlink.cover : data.id));
 
@@ -111,6 +111,7 @@ export default defineNuxtConfig({
     clientBundle: {
       icons,
       sizeLimitKb: 2048
-    }
+    },
+    collections: ["logos", "skill-icons", "simple-icons", "bi", "solar", "tabler", "ic", "octicon"]
   }
 });
