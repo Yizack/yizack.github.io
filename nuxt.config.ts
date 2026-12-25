@@ -1,5 +1,5 @@
-import { SITE } from "./app/utils/site";
-import dimatisData from "./app/assets/data/all.json";
+import { SITE } from "./app/utils/site.ts";
+import dimatisData from "./app/assets/data/all.json" with { type: "json" };
 import icons from "./app/icons.ts";
 
 const fanlinks = dimatisData.map(data => "/" + ("cover" in data.fanlink ? data.fanlink.cover : data.id));
@@ -69,12 +69,15 @@ export default defineNuxtConfig({
   spaLoadingTemplate: false,
 
   routeRules: {
-    "/:fanlink": { appMiddleware: "dimatis", prerender: true },
+    ...Object.fromEntries(
+      fanlinks.map(fanlink => [
+        fanlink,
+        { appMiddleware: "dimatis", prerender: true }
+      ] as const)
+    ),
     "/fanlinks": { redirect: SITE.fanlinks_url, prerender: true },
     "/@dimatis": { redirect: `${SITE.src_url}/links`, prerender: true }
   },
-
-  // future: { compatibilityVersion: 4 },
 
   features: {
     inlineStyles: false

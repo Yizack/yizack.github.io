@@ -55,7 +55,7 @@ declare global {
     title: string;
     description: string;
     tracks: string[];
-    cover: string;
+    art: string;
     type: string;
     date: string;
     person: string[];
