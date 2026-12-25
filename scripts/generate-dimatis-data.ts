@@ -15,7 +15,7 @@ Promise.all([
     if (value.type === "Album" || value.type === "EP") {
       acc.push({
         ...value,
-        id: value.cover,
+        id: value.art,
         title: `${value.title} (${value.type})`
       });
     }
