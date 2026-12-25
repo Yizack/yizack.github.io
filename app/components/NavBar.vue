@@ -1,30 +1,35 @@
 <script setup lang="ts">
 import type { NavigationMenuItem } from "@nuxt/ui";
 
-const pages: NavigationMenuItem[] = [
-  {
-    label: "About",
-    to: "#about"
-  },
-  {
-    label: "Work Experience",
-    to: "#work"
-  },
+const route = useRoute();
+
+const pages = computed<NavigationMenuItem[]>(() => [
   {
     label: "Projects",
-    to: "#projects"
+    to: "#projects",
+    active: route.hash === "#projects"
+  },
+  {
+    label: "Experience",
+    to: "#experience",
+    active: route.hash === "#experience"
+  },
+  {
+    label: "About",
+    to: "#about",
+    active: route.hash === "#about"
   },
   {
     label: "Resume",
     to: "/Eliezer_RANGEL_Resume_EN.pdf",
     external: true
   }
-];
+]);
 </script>
 
 <template>
   <UHeader
-    class="top-0 py-1 z-50 border-0 backdrop-blur-sm border-b border-default bg-default/75 shadow-sm"
+    class="top-0 z-50 border-b border-default bg-default/90 py-1 backdrop-blur-sm"
     toggle-side="left"
     :toggle="{
       icon: 'tabler:menu-2',
@@ -39,7 +44,13 @@ const pages: NavigationMenuItem[] = [
       class="ms-auto"
       :ui="{
         list: 'gap-4',
-        link: 'text-md hover:before:bg-accented/50 data-active:before:bg-accented/75 before:bg-elevated',
+        link: [
+          'text-sm text-toned underline-offset-4',
+          'hover:text-default hover:underline',
+          'data-active:text-primary data-active:underline',
+          'focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary',
+          'before:hidden',
+        ].join(' '),
         linkLabel: 'text-default',
       }"
     />

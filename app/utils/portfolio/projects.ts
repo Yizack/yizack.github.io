@@ -117,7 +117,7 @@ export default [
       { src: "/images/projects/mailchannels/code-full.webp", alt: "Full featured usage example" },
       { src: "/images/projects/mailchannels/docs.jpg", alt: "Documentation" }
     ],
-    technologies: ["Node.js", "Typescript", "GitHub Actions", "NPM", "MailChannels", "VitePress"]
+    technologies: ["Node.js", "Typescript", "GitHub Actions", "NPM", "VitePress"]
   },
   {
     name: "Jobs Board",
@@ -151,7 +151,7 @@ export default [
       { src: "/images/projects/nuxt-mailchannels/presentation.png", alt: "Presentation image" },
       { src: "/images/projects/nuxt-mailchannels/code.webp", alt: "Usage example" }
     ],
-    technologies: ["Nuxt", "Typescript", "GitHub Actions", "Vue.js", "NPM", "MailChannels"]
+    technologies: ["Nuxt", "Typescript", "GitHub Actions", "Vue.js", "NPM"]
   },
   {
     name: "nuxt-webhook-validators",
@@ -235,7 +235,7 @@ export default [
     url: "https://unbot.me/",
     github: "https://github.com/Yizack/unbotme",
     images: [{ src: "/images/projects/unbotme.jpg" }],
-    technologies: ["Nuxt", "Node.js", "Vue.js", "Typescript", "Cloudflare D1", "Bootstrap 5", "Drizzle-ORM", "Twitch API", "WebSocket"]
+    technologies: ["Nuxt", "Node.js", "Vue.js", "Typescript", "Cloudflare D1", "Bootstrap 5", "Drizzle-ORM", "Twitch API", "WebSockets"]
   },
   {
     name: "my-npm-list",

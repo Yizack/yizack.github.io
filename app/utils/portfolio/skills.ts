@@ -12,13 +12,17 @@ export default [
   {
     title: "Javascript",
     stack: [
-      { name: "ES6+", icon: "logos:javascript" },
+      { name: "JavaScript", icon: "logos:javascript" },
+      { name: "Typescript", icon: "logos:typescript-icon" },
       { name: "Node.js", icon: "logos:nodejs-icon-alt" },
       { name: "Vue.js", icon: "logos:vue" },
       { name: "Nuxt", icon: "logos:nuxt-icon" },
-      { name: "Typescript", icon: "logos:typescript-icon" },
+      { name: "Next.js", icon: "logos:nextjs-icon" },
+      { name: "React", icon: "logos:react" },
       { name: "PNPM", icon: "logos:pnpm" },
-      { name: "npm", icon: "logos:npm-icon" }
+      { name: "npm", icon: "logos:npm-icon" },
+      { name: "Electron", icon: "logos:electron" },
+      { name: "Vite", icon: "logos:vitejs" }
     ]
   },
   {
@@ -36,7 +40,7 @@ export default [
     title: "PHP",
     stack: [
       { name: "Laravel", icon: "logos:laravel" },
-      { name: "Native", icon: "logos:php" },
+      { name: "PHP", icon: "logos:php" },
       { name: "WordPress", icon: "skill-icons:wordpress" },
       { name: "Composer", icon: "logos:composer" }
     ]
@@ -100,7 +104,7 @@ export default [
       { name: "Webhooks", icon: "ic:round-webhook" },
       { name: "Redirects", icon: "bi:arrow-right-square-fill" },
       { name: "SSH/SFTP", icon: "bi:folder-fill" },
-      { name: "Websockets", icon: "bi:laptop" },
+      { name: "WebSockets", icon: "bi:laptop" },
       { name: "Email: DKIM Signing/SPF/DMARC", icon: "bi:envelope-fill" }
     ]
   },

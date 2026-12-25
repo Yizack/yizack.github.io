@@ -17,29 +17,28 @@
   "dependencies": {
     "@iconify-json/bi": "^1.2.7",
     "@iconify-json/ic": "^1.2.4",
-    "@iconify-json/logos": "^1.2.20",
-    "@iconify-json/octicon": "^1.2.40",
-    "@iconify-json/simple-icons": "^1.2.102",
+    "@iconify-json/logos": "^1.2.21",
+    "@iconify-json/octicon": "^1.2.42",
+    "@iconify-json/simple-icons": "^1.2.107",
     "@iconify-json/skill-icons": "^1.2.4",
-    "@iconify-json/solar": "^1.2.15",
-    "@iconify-json/tabler": "^1.2.45",
-    "@nuxt/icon": "^2.6.2",
-    "@nuxt/ui": "^4.12.0",
-    "@nuxtjs/color-mode": "^4.1.0",
-    "@vueuse/core": "^15.0.0",
-    "@yeger/vue-masonry-wall": "^6.1.4",
-    "nuxt": "^4.6.4",
-    "sass-embedded": "^1.108.2"
+    "@iconify-json/solar": "^1.2.18",
+    "@iconify-json/tabler": "^1.2.54",
+    "@nuxt/icon": "^2.6.5",
+    "@nuxt/ui": "^4.13.3",
+    "@nuxtjs/color-mode": "^4.2.0",
+    "@vueuse/core": "^15.1.0",
+    "nuxt": "^4.7.1",
+    "sass-embedded": "^2.3.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@yizack/eslint-config": "^0.0.6",
-    "eslint": "^10.14.0",
+    "@types/node": "^26.6.12",
+    "@yizack/eslint-config": "^0.0.7",
+    "eslint": "^10.17.0",
     "nuxt-ui-colors-no-inline": "^0.0.6",
-    "stylelint": "^17.16.0",
+    "stylelint": "^18.3.0",
     "stylelint-config-standard-scss": "^17.0.0",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.4"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.30.1"
 }

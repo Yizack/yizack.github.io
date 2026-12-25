@@ -30,20 +30,8 @@ export const portfolio = {
   works,
   languages: [
     { name: "Spanish", level: "Native", p: 100 },
-    { name: "English", level: "Medium / Advanced", p: 90 },
-    { name: "French", level: "Basic / Medium", p: 35 }
-  ],
-  qualities: [
-    "Clean and readable code",
-    "Use of code linter rules",
-    "Performance optimization",
-    "Troubleshooting",
-    "Continuous Integration",
-    "Conventional Commits",
-    "Optimistic",
-    "Ability to adapt and learn",
-    "Analytical and logical skills",
-    "Time management"
+    { name: "English", level: "Medium to advanced", p: 90 },
+    { name: "French", level: "Basic to medium", p: 35 }
   ],
   skills,
   projects
